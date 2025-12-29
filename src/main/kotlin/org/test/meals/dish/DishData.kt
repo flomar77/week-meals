@@ -1,6 +1,6 @@
-package org.test.demo.dish
+package org.test.meals.dish
 
-data class DishData (
+data class DishData(
     var id: Long? = null,
     var name: String,
     var season: String? = null,

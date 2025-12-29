@@ -1,4 +1,4 @@
-package org.test.demo.dish
+package org.test.meals.dish
 
 import org.springframework.stereotype.Repository
 

@@ -1,4 +1,4 @@
-package org.test.demo.meal
+package org.test.meals.meal
 
 //import jakarta.persistence.Entity
 //import org.springframework.data.annotation.Id

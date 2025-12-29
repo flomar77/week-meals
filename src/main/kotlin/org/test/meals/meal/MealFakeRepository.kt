@@ -1,15 +1,15 @@
-package org.test.demo.meal
+package org.test.meals.meal
 
 import org.springframework.stereotype.Repository
-import org.test.demo.meal.MealData
 
 interface MealRepository {
     fun getMeal(id: Long): MealData
     fun saveMeal(mealData: MealData)
 }
+
 @Repository
-class MealFakeRepository: MealRepository {
-    private var id: Long = 0;
+class MealFakeRepository : MealRepository {
+    private var id: Long = 0
     val meals = mutableListOf<MealData>()
     override fun getMeal(id: Long): MealData {
         val meal = meals.find { it.id == id }
@@ -18,8 +18,9 @@ class MealFakeRepository: MealRepository {
         }
         return meal
     }
+
     override fun saveMeal(mealData: MealData) {
-        var id = id + 1;
+        var id = id + 1
         meals.add(mealData.copy(id = id))
     }
 }

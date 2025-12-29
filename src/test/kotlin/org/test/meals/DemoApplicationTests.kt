@@ -1,4 +1,4 @@
-package org.test.demo
+package org.test.meals
 
 import org.junit.jupiter.api.Test
 import org.springframework.boot.test.context.SpringBootTest

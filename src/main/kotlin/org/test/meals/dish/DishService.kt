@@ -1,4 +1,4 @@
-package org.test.demo.dish
+package org.test.meals.dish
 
 import org.springframework.beans.factory.annotation.Autowired
 import org.springframework.stereotype.Service

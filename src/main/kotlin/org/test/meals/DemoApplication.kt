@@ -1,4 +1,4 @@
-package org.test.demo
+package org.test.meals
 
 import org.springframework.boot.autoconfigure.SpringBootApplication
 import org.springframework.boot.runApplication
