@@ -1,0 +1,23 @@
+erDiagram
+    DAY_MEALS }|..|{ MEAL : uses
+    MEAL_DISHES }|..|{ MEAL : uses
+    MEAL_DISHES }|..|{ DISH : uses
+    MEAL {
+        string uuid
+        string type(opt)
+    }
+    DISH {
+        string uuid
+        string name
+        string season
+        string type(opt)
+    }
+    DAY_MEALS {
+        date time
+        uuid meal
+    }
+    MEAL_DISHES {
+        uuid meal
+        uuid dish
+        int order
+    }
